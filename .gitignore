@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+scraper.log
+scraper_state.json
+scraper_state.tmp
+media/*.jpg
+output/*.csv
+output/*.json

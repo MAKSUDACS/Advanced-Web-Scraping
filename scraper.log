@@ -1,0 +1,931 @@
+2026-12-07 23:13:55,448 | INFO | Starting/resuming at: https://books.toscrape.com/
+2026-12-07 23:13:55,448 | INFO | Catalog page 1 of 5: https://books.toscrape.com/
+2026-12-07 23:14:01,466 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html | could not convert string to float: 'Â51.77'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â51.77'
+2026-12-07 23:14:03,917 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html | could not convert string to float: 'Â53.74'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â53.74'
+2026-12-07 23:14:06,267 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/soumission_998/index.html | could not convert string to float: 'Â50.10'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â50.10'
+2026-12-07 23:14:07,956 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/sharp-objects_997/index.html | could not convert string to float: 'Â47.82'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â47.82'
+2026-12-07 23:14:09,571 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html | could not convert string to float: 'Â54.23'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â54.23'
+2026-12-07 23:14:11,642 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-requiem-red_995/index.html | could not convert string to float: 'Â22.65'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â22.65'
+2026-12-07 23:14:14,072 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-dirty-little-secrets-of-getting-your-dream-job_994/index.html | could not convert string to float: 'Â33.34'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â33.34'
+2026-12-07 23:14:16,529 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-coming-woman-a-novel-based-on-the-life-of-the-infamous-feminist-victoria-woodhull_993/index.html | could not convert string to float: 'Â17.93'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â17.93'
+2026-12-07 23:14:18,930 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-boys-in-the-boat-nine-americans-and-their-epic-quest-for-gold-at-the-1936-berlin-olympics_992/index.html | could not convert string to float: 'Â22.60'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â22.60'
+2026-12-07 23:14:20,842 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-black-maria_991/index.html | could not convert string to float: 'Â52.15'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â52.15'
+2026-12-07 23:14:23,493 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/starving-hearts-triangular-trade-trilogy-1_990/index.html | could not convert string to float: 'Â13.99'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â13.99'
+2026-12-07 23:14:25,439 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/shakespeares-sonnets_989/index.html | could not convert string to float: 'Â20.66'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â20.66'
+2026-12-07 23:14:28,043 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/set-me-free_988/index.html | could not convert string to float: 'Â17.46'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â17.46'
+2026-12-07 23:14:30,478 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/scott-pilgrims-precious-little-life-scott-pilgrim-1_987/index.html | could not convert string to float: 'Â52.29'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â52.29'
+2026-12-07 23:14:32,195 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/rip-it-up-and-start-again_986/index.html | could not convert string to float: 'Â35.02'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â35.02'
+2026-12-07 23:14:34,153 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/our-band-could-be-your-life-scenes-from-the-american-indie-underground-1981-1991_985/index.html | could not convert string to float: 'Â57.25'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â57.25'
+2026-12-07 23:14:36,745 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/olio_984/index.html | could not convert string to float: 'Â23.88'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â23.88'
+2026-12-07 23:14:38,417 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/mesaerion-the-best-science-fiction-stories-1800-1849_983/index.html | could not convert string to float: 'Â37.59'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â37.59'
+2026-12-07 23:14:40,968 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/libertarianism-for-beginners_982/index.html | could not convert string to float: 'Â51.33'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â51.33'
+2026-12-07 23:14:43,336 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/its-only-the-himalayas_981/index.html | could not convert string to float: 'Â45.17'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â45.17'
+2026-12-07 23:14:43,338 | INFO | Catalog page 2 of 5: https://books.toscrape.com/catalogue/page-2.html
+2026-12-07 23:14:48,553 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/in-her-wake_980/index.html | could not convert string to float: 'Â12.84'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â12.84'
+2026-12-07 23:14:50,169 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/how-music-works_979/index.html | could not convert string to float: 'Â37.32'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â37.32'
+2026-12-07 23:14:51,866 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/foolproof-preserving-a-guide-to-small-batch-jams-jellies-pickles-condiments-and-more-a-foolproof-guide-to-making-small-batch-jams-jellies-pickles-condiments-and-more_978/index.html | could not convert string to float: 'Â30.52'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â30.52'
+2026-12-07 23:14:53,783 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/chase-me-paris-nights-2_977/index.html | could not convert string to float: 'Â25.27'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â25.27'
+2026-12-07 23:14:55,446 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/black-dust_976/index.html | could not convert string to float: 'Â34.53'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â34.53'
+2026-12-07 23:14:57,724 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/birdsong-a-story-in-pictures_975/index.html | could not convert string to float: 'Â54.64'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â54.64'
+2026-12-07 23:15:00,420 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/americas-cradle-of-quarterbacks-western-pennsylvanias-football-factory-from-johnny-unitas-to-joe-montana_974/index.html | could not convert string to float: 'Â22.50'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â22.50'
+2026-12-07 23:15:02,854 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/aladdin-and-his-wonderful-lamp_973/index.html | could not convert string to float: 'Â53.13'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â53.13'
+2026-12-07 23:15:04,984 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/worlds-elsewhere-journeys-around-shakespeares-globe_972/index.html | could not convert string to float: 'Â40.30'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â40.30'
+2026-12-07 23:15:07,594 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/wall-and-piece_971/index.html | could not convert string to float: 'Â44.18'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â44.18'
+2026-12-07 23:15:09,582 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-four-agreements-a-practical-guide-to-personal-freedom_970/index.html | could not convert string to float: 'Â17.66'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â17.66'
+2026-12-07 23:15:11,970 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-five-love-languages-how-to-express-heartfelt-commitment-to-your-mate_969/index.html | could not convert string to float: 'Â31.05'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â31.05'
+2026-12-07 23:15:14,970 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-elephant-tree_968/index.html | could not convert string to float: 'Â23.82'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â23.82'
+2026-12-07 23:15:16,633 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-bear-and-the-piano_967/index.html | could not convert string to float: 'Â36.89'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â36.89'
+2026-12-07 23:15:19,151 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/sophies-world_966/index.html | could not convert string to float: 'Â15.94'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â15.94'
+2026-12-07 23:15:22,191 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/penny-maybe_965/index.html | could not convert string to float: 'Â33.29'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â33.29'
+2026-12-07 23:15:24,822 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/maude-1883-1993she-grew-up-with-the-country_964/index.html | could not convert string to float: 'Â18.02'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â18.02'
+2026-12-07 23:15:27,246 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/in-a-dark-dark-wood_963/index.html | could not convert string to float: 'Â19.63'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â19.63'
+2026-12-07 23:15:30,244 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/behind-closed-doors_962/index.html | could not convert string to float: 'Â52.22'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â52.22'
+2026-12-07 23:15:33,254 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/you-cant-bury-them-all-poems_961/index.html | could not convert string to float: 'Â33.63'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â33.63'
+2026-12-07 23:15:33,256 | INFO | Catalog page 3 of 5: https://books.toscrape.com/catalogue/page-3.html
+2026-12-07 23:15:37,292 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/slow-states-of-collapse-poems_960/index.html | could not convert string to float: 'Â57.31'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â57.31'
+2026-12-07 23:15:39,667 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/reasons-to-stay-alive_959/index.html | could not convert string to float: 'Â26.41'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â26.41'
+2026-12-07 23:15:42,595 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/private-paris-private-10_958/index.html | could not convert string to float: 'Â47.61'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â47.61'
+2026-12-07 23:15:44,759 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/higherselfie-wake-up-your-life-free-your-soul-find-your-tribe_957/index.html | could not convert string to float: 'Â23.11'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â23.11'
+2026-12-07 23:15:47,611 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/without-borders-wanderlove-1_956/index.html | could not convert string to float: 'Â45.07'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â45.07'
+2026-12-07 23:15:50,506 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/when-we-collided_955/index.html | could not convert string to float: 'Â31.77'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â31.77'
+2026-12-07 23:15:52,352 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/we-love-you-charlie-freeman_954/index.html | could not convert string to float: 'Â50.27'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â50.27'
+2026-12-07 23:15:55,207 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/untitled-collection-sabbath-poems-2014_953/index.html | could not convert string to float: 'Â14.27'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â14.27'
+2026-12-07 23:15:57,189 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/unseen-city-the-majesty-of-pigeons-the-discreet-charm-of-snails-other-wonders-of-the-urban-wilderness_952/index.html | could not convert string to float: 'Â44.18'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â44.18'
+2026-12-07 23:15:59,286 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/unicorn-tracks_951/index.html | could not convert string to float: 'Â18.78'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â18.78'
+2026-12-07 23:16:01,098 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/unbound-how-eight-technologies-made-us-human-transformed-society-and-brought-our-world-to-the-brink_950/index.html | could not convert string to float: 'Â25.52'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â25.52'
+2026-12-07 23:16:02,797 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/tsubasa-world-chronicle-2-tsubasa-world-chronicle-2_949/index.html | could not convert string to float: 'Â16.28'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â16.28'
+2026-12-07 23:16:04,722 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/throwing-rocks-at-the-google-bus-how-growth-became-the-enemy-of-prosperity_948/index.html | could not convert string to float: 'Â31.12'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â31.12'
+2026-12-07 23:16:07,137 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/this-one-summer_947/index.html | could not convert string to float: 'Â19.49'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â19.49'
+2026-12-07 23:16:10,142 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/thirst_946/index.html | could not convert string to float: 'Â17.27'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â17.27'
+2026-12-07 23:16:12,577 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-torch-is-passed-a-harding-family-story_945/index.html | could not convert string to float: 'Â19.09'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â19.09'
+2026-12-07 23:16:14,403 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-secret-of-dreadwillow-carse_944/index.html | could not convert string to float: 'Â56.13'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â56.13'
+2026-12-07 23:16:16,823 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-pioneer-woman-cooks-dinnertime-comfort-classics-freezer-food-16-minute-meals-and-other-delicious-ways-to-solve-supper_943/index.html | could not convert string to float: 'Â56.41'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â56.41'
+2026-12-07 23:16:19,268 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-past-never-ends_942/index.html | could not convert string to float: 'Â56.50'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â56.50'
+2026-12-07 23:16:21,244 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-natural-history-of-us-the-fine-art-of-pretending-2_941/index.html | could not convert string to float: 'Â45.22'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â45.22'
+2026-12-07 23:16:21,246 | INFO | Catalog page 4 of 5: https://books.toscrape.com/catalogue/page-4.html
+2026-12-07 23:16:26,574 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-nameless-city-the-nameless-city-1_940/index.html | could not convert string to float: 'Â38.16'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â38.16'
+2026-12-07 23:16:28,398 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-murder-that-never-was-forensic-instincts-5_939/index.html | could not convert string to float: 'Â54.11'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â54.11'
+2026-12-07 23:16:30,368 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-most-perfect-thing-inside-and-outside-a-birds-egg_938/index.html | could not convert string to float: 'Â42.96'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â42.96'
+2026-12-07 23:16:32,793 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-mindfulness-and-acceptance-workbook-for-anxiety-a-guide-to-breaking-free-from-anxiety-phobias-and-worry-using-acceptance-and-commitment-therapy_937/index.html | could not convert string to float: 'Â23.89'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â23.89'
+2026-12-07 23:16:35,100 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-life-changing-magic-of-tidying-up-the-japanese-art-of-decluttering-and-organizing_936/index.html | could not convert string to float: 'Â16.77'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â16.77'
+2026-12-07 23:16:36,706 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-inefficiency-assassin-time-management-tactics-for-working-smarter-not-longer_935/index.html | could not convert string to float: 'Â20.59'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â20.59'
+2026-12-07 23:16:39,608 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-gutsy-girl-escapades-for-your-life-of-epic-adventure_934/index.html | could not convert string to float: 'Â37.13'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â37.13'
+2026-12-07 23:16:41,202 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-electric-pencil-drawings-from-inside-state-hospital-no-3_933/index.html | could not convert string to float: 'Â56.06'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â56.06'
+2026-12-07 23:16:43,100 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-death-of-humanity-and-the-case-for-life_932/index.html | could not convert string to float: 'Â58.11'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â58.11'
+2026-12-07 23:16:44,880 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-bulletproof-diet-lose-up-to-a-pound-a-day-reclaim-energy-and-focus-upgrade-your-life_931/index.html | could not convert string to float: 'Â49.05'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â49.05'
+2026-12-07 23:16:47,303 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-art-forger_930/index.html | could not convert string to float: 'Â40.76'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â40.76'
+2026-12-07 23:16:49,480 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-age-of-genius-the-seventeenth-century-and-the-birth-of-the-modern-mind_929/index.html | could not convert string to float: 'Â19.73'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â19.73'
+2026-12-07 23:16:51,831 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/the-activists-tao-te-ching-ancient-advice-for-a-modern-revolution_928/index.html | could not convert string to float: 'Â32.24'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â32.24'
+2026-12-07 23:16:53,696 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/spark-joy-an-illustrated-master-class-on-the-art-of-organizing-and-tidying-up_927/index.html | could not convert string to float: 'Â41.83'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â41.83'
+2026-12-07 23:16:56,562 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/soul-reader_926/index.html | could not convert string to float: 'Â39.58'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â39.58'
+2026-12-07 23:16:58,279 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/security_925/index.html | could not convert string to float: 'Â39.25'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â39.25'
+2026-12-07 23:17:01,253 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/saga-volume-6-saga-collected-editions-6_924/index.html | could not convert string to float: 'Â25.02'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â25.02'
+2026-12-07 23:17:03,838 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/saga-volume-5-saga-collected-editions-5_923/index.html | could not convert string to float: 'Â51.04'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â51.04'
+2026-12-07 23:17:05,630 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/reskilling-america-learning-to-labor-in-the-twenty-first-century_922/index.html | could not convert string to float: 'Â19.83'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â19.83'
+2026-12-07 23:17:07,720 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/rat-queens-vol-3-demons-rat-queens-collected-editions-11-15_921/index.html | could not convert string to float: 'Â50.40'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â50.40'
+2026-12-07 23:17:07,722 | INFO | Catalog page 5 of 5: https://books.toscrape.com/catalogue/page-5.html
+2026-12-07 23:17:11,986 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/princess-jellyfish-2-in-1-omnibus-vol-01-princess-jellyfish-2-in-1-omnibus-1_920/index.html | could not convert string to float: 'Â13.61'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â13.61'
+2026-12-07 23:17:14,010 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/princess-between-worlds-wide-awake-princess-5_919/index.html | could not convert string to float: 'Â13.34'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â13.34'
+2026-12-07 23:17:16,688 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/pop-gun-war-volume-1-gift_918/index.html | could not convert string to float: 'Â18.97'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â18.97'
+2026-12-07 23:17:19,538 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/political-suicide-missteps-peccadilloes-bad-calls-backroom-hijinx-sordid-pasts-rotten-breaks-and-just-plain-dumb-mistakes-in-the-annals-of-american-politics_917/index.html | could not convert string to float: 'Â36.28'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â36.28'
+2026-12-07 23:17:22,029 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/patience_916/index.html | could not convert string to float: 'Â10.16'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â10.16'
+2026-12-07 23:17:24,888 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/outcast-vol-1-a-darkness-surrounds-him-outcast-1_915/index.html | could not convert string to float: 'Â15.44'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â15.44'
+2026-12-07 23:17:26,814 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/orange-the-complete-collection-1-orange-the-complete-collection-1_914/index.html | could not convert string to float: 'Â48.41'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â48.41'
+2026-12-07 23:17:28,888 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/online-marketing-for-busy-authors-a-step-by-step-guide_913/index.html | could not convert string to float: 'Â46.35'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â46.35'
+2026-12-07 23:17:31,439 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/on-a-midnight-clear_912/index.html | could not convert string to float: 'Â14.07'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â14.07'
+2026-12-07 23:17:33,342 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/obsidian-lux-1_911/index.html | could not convert string to float: 'Â14.86'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â14.86'
+2026-12-07 23:17:36,051 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/my-paris-kitchen-recipes-and-stories_910/index.html | could not convert string to float: 'Â33.37'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â33.37'
+2026-12-07 23:17:38,923 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/masks-and-shadows_909/index.html | could not convert string to float: 'Â56.40'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â56.40'
+2026-12-07 23:17:40,707 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/mama-tried-traditional-italian-cooking-for-the-screwed-crude-vegan-and-tattooed_908/index.html | could not convert string to float: 'Â14.02'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â14.02'
+2026-12-07 23:17:43,011 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/lumberjanes-vol-2-friendship-to-the-max-lumberjanes-5-8_907/index.html | could not convert string to float: 'Â46.91'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â46.91'
+2026-12-07 23:17:45,284 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/lumberjanes-vol-1-beware-the-kitten-holy-lumberjanes-1-4_906/index.html | could not convert string to float: 'Â45.61'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â45.61'
+2026-12-07 23:17:48,139 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/lumberjanes-vol-3-a-terrible-plan-lumberjanes-9-12_905/index.html | could not convert string to float: 'Â19.92'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â19.92'
+2026-12-07 23:17:50,200 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/layered-baking-building-and-styling-spectacular-cakes_904/index.html | could not convert string to float: 'Â40.11'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â40.11'
+2026-12-07 23:17:51,780 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/judo-seven-steps-to-black-belt-an-introductory-guide-for-beginners_903/index.html | could not convert string to float: 'Â53.90'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â53.90'
+2026-12-07 23:17:53,956 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/join_902/index.html | could not convert string to float: 'Â35.67'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â35.67'
+2026-12-07 23:17:55,666 | ERROR | Malformed/failed product skipped: https://books.toscrape.com/catalogue/in-the-country-we-love-my-family-divided_901/index.html | could not convert string to float: 'Â22.00'
+Traceback (most recent call last):
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 311, in run_scraper
+    record, image_url = parse_product(session, product_url)
+                        ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\User\Desktop\Advanced_Book_Scraper\core\scraper.py", line 147, in parse_product
+    price = float(price_text)
+ValueError: could not convert string to float: 'Â22.00'
+2026-12-07 23:17:55,680 | WARNING | Expected 100 records after 5 pages, but currently have 0. Check scraper.log and scraper_state.json before submission.
+2026-12-08 20:09:24,428 | INFO | Starting/resuming at: https://books.toscrape.com/
+2026-12-08 20:09:24,429 | INFO | Already collected: 0/100
+2026-12-08 20:09:24,429 | INFO | Catalog page 1 of 5: https://books.toscrape.com/
+2026-12-08 20:09:28,168 | INFO | Collected 1/100: A Light in the Attic
+2026-12-08 20:09:29,457 | INFO | Collected 2/100: Tipping the Velvet
+2026-12-08 20:09:32,029 | INFO | Collected 3/100: Soumission
+2026-12-08 20:09:34,337 | INFO | Collected 4/100: Sharp Objects
+2026-12-08 20:09:37,225 | INFO | Collected 5/100: Sapiens: A Brief History of Humankind
+2026-12-08 20:09:40,109 | INFO | Collected 6/100: The Requiem Red
+2026-12-08 20:09:42,584 | INFO | Collected 7/100: The Dirty Little Secrets of Getting Your Dream Job
+2026-12-08 20:09:44,920 | INFO | Collected 8/100: The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull
+2026-12-08 20:09:47,241 | INFO | Collected 9/100: The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics
+2026-12-08 20:09:49,495 | INFO | Collected 10/100: The Black Maria
+2026-12-08 20:09:52,000 | INFO | Collected 11/100: Starving Hearts (Triangular Trade Trilogy, #1)
+2026-12-08 20:09:54,338 | INFO | Collected 12/100: Shakespeare's Sonnets
+2026-12-08 20:09:56,040 | INFO | Collected 13/100: Set Me Free
+2026-12-08 20:09:58,650 | INFO | Collected 14/100: Scott Pilgrim's Precious Little Life (Scott Pilgrim #1)
+2026-12-08 20:10:00,683 | INFO | Collected 15/100: Rip it Up and Start Again
+2026-12-08 20:10:02,518 | INFO | Collected 16/100: Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991
+2026-12-08 20:10:04,663 | INFO | Collected 17/100: Olio
+2026-12-08 20:10:06,835 | INFO | Collected 18/100: Mesaerion: The Best Science Fiction Stories 1800-1849
+2026-12-08 20:10:08,689 | INFO | Collected 19/100: Libertarianism for Beginners
+2026-12-08 20:10:11,735 | INFO | Collected 20/100: It's Only the Himalayas
+2026-12-08 20:10:13,514 | INFO | Catalog page 2 of 5: https://books.toscrape.com/catalogue/page-2.html
+2026-12-08 20:10:15,925 | INFO | Collected 21/100: In Her Wake
+2026-12-08 20:10:18,230 | INFO | Collected 22/100: How Music Works
+2026-12-08 20:10:19,915 | INFO | Collected 23/100: Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More
+2026-12-08 20:10:22,332 | INFO | Collected 24/100: Chase Me (Paris Nights #2)
+2026-12-08 20:10:24,962 | INFO | Collected 25/100: Black Dust
+2026-12-08 20:10:27,264 | INFO | Collected 26/100: Birdsong: A Story in Pictures
+2026-12-08 20:10:29,659 | INFO | Collected 27/100: America's Cradle of Quarterbacks: Western Pennsylvania's Football Factory from Johnny Unitas to Joe Montana
+2026-12-08 20:10:31,843 | INFO | Collected 28/100: Aladdin and His Wonderful Lamp
+2026-12-08 20:10:33,610 | INFO | Collected 29/100: Worlds Elsewhere: Journeys Around Shakespeare’s Globe
+2026-12-08 20:10:36,673 | INFO | Collected 30/100: Wall and Piece
+2026-12-08 20:10:38,590 | INFO | Collected 31/100: The Four Agreements: A Practical Guide to Personal Freedom
+2026-12-08 20:10:41,346 | INFO | Collected 32/100: The Five Love Languages: How to Express Heartfelt Commitment to Your Mate
+2026-12-08 20:10:43,917 | INFO | Collected 33/100: The Elephant Tree
+2026-12-08 20:10:46,739 | INFO | Collected 34/100: The Bear and the Piano
+2026-12-08 20:10:48,592 | INFO | Collected 35/100: Sophie's World
+2026-12-08 20:10:50,344 | INFO | Collected 36/100: Penny Maybe
+2026-12-08 20:10:52,857 | INFO | Collected 37/100: Maude (1883-1993):She Grew Up with the country
+2026-12-08 20:10:54,843 | INFO | Collected 38/100: In a Dark, Dark Wood
+2026-12-08 20:10:57,051 | INFO | Collected 39/100: Behind Closed Doors
+2026-12-08 20:10:59,414 | INFO | Collected 40/100: You can't bury them all: Poems
+2026-12-08 20:11:01,211 | INFO | Catalog page 3 of 5: https://books.toscrape.com/catalogue/page-3.html
+2026-12-08 20:11:03,932 | INFO | Collected 41/100: Slow States of Collapse: Poems
+2026-12-08 20:11:05,755 | INFO | Collected 42/100: Reasons to Stay Alive
+2026-12-08 20:11:07,356 | INFO | Collected 43/100: Private Paris (Private #10)
+2026-12-08 20:11:08,947 | INFO | Collected 44/100: #HigherSelfie: Wake Up Your Life. Free Your Soul. Find Your Tribe.
+2026-12-08 20:11:11,384 | INFO | Collected 45/100: Without Borders (Wanderlove #1)
+2026-12-08 20:11:13,059 | INFO | Collected 46/100: When We Collided
+2026-12-08 20:11:15,862 | INFO | Collected 47/100: We Love You, Charlie Freeman
+2026-12-08 20:11:18,055 | INFO | Collected 48/100: Untitled Collection: Sabbath Poems 2014
+2026-12-08 20:11:20,678 | INFO | Collected 49/100: Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness
+2026-12-08 20:11:22,998 | INFO | Collected 50/100: Unicorn Tracks
+2026-12-08 20:11:25,791 | INFO | Collected 51/100: Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink
+2026-12-08 20:11:27,795 | INFO | Collected 52/100: Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2)
+2026-12-08 20:11:30,031 | INFO | Collected 53/100: Throwing Rocks at the Google Bus: How Growth Became the Enemy of Prosperity
+2026-12-08 20:11:31,641 | INFO | Collected 54/100: This One Summer
+2026-12-08 20:11:33,752 | INFO | Collected 55/100: Thirst
+2026-12-08 20:11:35,880 | INFO | Collected 56/100: The Torch Is Passed: A Harding Family Story
+2026-12-08 20:11:37,443 | INFO | Collected 57/100: The Secret of Dreadwillow Carse
+2026-12-08 20:11:40,057 | INFO | Collected 58/100: The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!
+2026-12-08 20:11:42,493 | INFO | Collected 59/100: The Past Never Ends
+2026-12-08 20:11:45,474 | INFO | Collected 60/100: The Natural History of Us (The Fine Art of Pretending #2)
+2026-12-08 20:11:47,387 | INFO | Catalog page 4 of 5: https://books.toscrape.com/catalogue/page-4.html
+2026-12-08 20:11:50,182 | INFO | Collected 61/100: The Nameless City (The Nameless City #1)
+2026-12-08 20:11:52,479 | INFO | Collected 62/100: The Murder That Never Was (Forensic Instincts #5)
+2026-12-08 20:11:55,193 | INFO | Collected 63/100: The Most Perfect Thing: Inside (and Outside) a Bird's Egg
+2026-12-08 20:11:56,862 | INFO | Collected 64/100: The Mindfulness and Acceptance Workbook for Anxiety: A Guide to Breaking Free from Anxiety, Phobias, and Worry Using Acceptance and Commitment Therapy
+2026-12-08 20:11:59,064 | INFO | Collected 65/100: The Life-Changing Magic of Tidying Up: The Japanese Art of Decluttering and Organizing
+2026-12-08 20:12:00,739 | INFO | Collected 66/100: The Inefficiency Assassin: Time Management Tactics for Working Smarter, Not Longer
+2026-12-08 20:12:02,500 | INFO | Collected 67/100: The Gutsy Girl: Escapades for Your Life of Epic Adventure
+2026-12-08 20:12:04,949 | INFO | Collected 68/100: The Electric Pencil: Drawings from Inside State Hospital No. 3
+2026-12-08 20:12:06,614 | INFO | Collected 69/100: The Death of Humanity: and the Case for Life
+2026-12-08 20:12:09,286 | INFO | Collected 70/100: The Bulletproof Diet: Lose up to a Pound a Day, Reclaim Energy and Focus, Upgrade Your Life
+2026-12-08 20:12:11,505 | INFO | Collected 71/100: The Art Forger
+2026-12-08 20:12:13,614 | INFO | Collected 72/100: The Age of Genius: The Seventeenth Century and the Birth of the Modern Mind
+2026-12-08 20:12:16,264 | INFO | Collected 73/100: The Activist's Tao Te Ching: Ancient Advice for a Modern Revolution
+2026-12-08 20:12:18,283 | INFO | Collected 74/100: Spark Joy: An Illustrated Master Class on the Art of Organizing and Tidying Up
+2026-12-08 20:12:20,624 | INFO | Collected 75/100: Soul Reader
+2026-12-08 20:12:22,392 | INFO | Collected 76/100: Security
+2026-12-08 20:12:25,203 | INFO | Collected 77/100: Saga, Volume 6 (Saga (Collected Editions) #6)
+2026-12-08 20:12:27,790 | INFO | Collected 78/100: Saga, Volume 5 (Saga (Collected Editions) #5)
+2026-12-08 20:12:29,727 | INFO | Collected 79/100: Reskilling America: Learning to Labor in the Twenty-First Century
+2026-12-08 20:12:32,667 | INFO | Collected 80/100: Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15)
+2026-12-08 20:12:34,771 | INFO | Catalog page 5 of 5: https://books.toscrape.com/catalogue/page-5.html
+2026-12-08 20:12:37,572 | INFO | Collected 81/100: Princess Jellyfish 2-in-1 Omnibus, Vol. 01 (Princess Jellyfish 2-in-1 Omnibus #1)
+2026-12-08 20:12:39,422 | INFO | Collected 82/100: Princess Between Worlds (Wide-Awake Princess #5)
+2026-12-08 20:12:41,908 | INFO | Collected 83/100: Pop Gun War, Volume 1: Gift
+2026-12-08 20:12:44,096 | INFO | Collected 84/100: Political Suicide: Missteps, Peccadilloes, Bad Calls, Backroom Hijinx, Sordid Pasts, Rotten Breaks, and Just Plain Dumb Mistakes in the Annals of American Politics
+2026-12-08 20:12:46,550 | INFO | Collected 85/100: Patience
+2026-12-08 20:12:49,478 | INFO | Collected 86/100: Outcast, Vol. 1: A Darkness Surrounds Him (Outcast #1)
+2026-12-08 20:12:51,582 | INFO | Collected 87/100: orange: The Complete Collection 1 (orange: The Complete Collection #1)
+2026-12-08 20:12:53,762 | INFO | Collected 88/100: Online Marketing for Busy Authors: A Step-By-Step Guide
+2026-12-08 20:12:56,722 | INFO | Collected 89/100: On a Midnight Clear
+2026-12-08 20:12:59,317 | INFO | Collected 90/100: Obsidian (Lux #1)
+2026-12-08 20:13:01,354 | INFO | Collected 91/100: My Paris Kitchen: Recipes and Stories
+2026-12-08 20:13:04,474 | INFO | Collected 92/100: Masks and Shadows
+2026-12-08 20:13:06,959 | INFO | Collected 93/100: Mama Tried: Traditional Italian Cooking for the Screwed, Crude, Vegan, and Tattooed
+2026-12-08 20:13:09,560 | INFO | Collected 94/100: Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8)
+2026-12-08 20:13:11,376 | INFO | Collected 95/100: Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4)
+2026-12-08 20:13:13,832 | INFO | Collected 96/100: Lumberjanes Vol. 3: A Terrible Plan (Lumberjanes #9-12)
+2026-12-08 20:13:16,702 | INFO | Collected 97/100: Layered: Baking, Building, and Styling Spectacular Cakes
+2026-12-08 20:13:19,620 | INFO | Collected 98/100: Judo: Seven Steps to Black Belt (an Introductory Guide for Beginners)
+2026-12-08 20:13:21,491 | INFO | Collected 99/100: Join
+2026-12-08 20:13:23,735 | INFO | Collected 100/100: In the Country We Love: My Family Divided
+2026-12-08 20:13:23,742 | INFO | CSV saved: C:\Users\User\Desktop\Advanced_Book_Scraper\output\books.csv
+2026-12-08 20:13:23,742 | INFO | JSON saved: C:\Users\User\Desktop\Advanced_Book_Scraper\output\books.json
+2026-12-08 20:13:23,742 | INFO | Unique books collected: 100
+2026-12-08 20:13:23,744 | INFO | Target reached: 100 books
+2026-12-08 20:13:23,744 | INFO | Downloading first 10 cover images...
+2026-12-08 20:13:25,289 | INFO | Image downloaded: 8496bf8dba16cd78.jpg
+2026-12-08 20:13:28,032 | INFO | Image downloaded: 9ce5c6cb27802209.jpg
+2026-12-08 20:13:31,077 | INFO | Image downloaded: 098db6c284fd1cae.jpg
+2026-12-08 20:13:33,750 | INFO | Image downloaded: e4d2875a79dec790.jpg
+2026-12-08 20:13:36,730 | INFO | Image downloaded: 11d15c9a1da0e8a2.jpg
+2026-12-08 20:13:39,351 | INFO | Image downloaded: aac020c8433bb003.jpg
+2026-12-08 20:13:41,477 | INFO | Image downloaded: a409c6600a9f46d0.jpg
+2026-12-08 20:13:43,901 | INFO | Image downloaded: b25e18865d7a8f4c.jpg
+2026-12-08 20:13:47,356 | INFO | Image downloaded: 391b72647ba9c224.jpg
+2026-12-08 20:13:50,574 | INFO | Image downloaded: 292f5353853f38f2.jpg
+2026-12-08 20:13:52,145 | INFO | Total images downloaded: 10
+2026-12-08 20:13:52,147 | INFO | Scraping completed successfully!
